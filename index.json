@@ -4,13 +4,13 @@
     "number": 9,
     "start": "2026-12-04T11:00:00.000Z",
     "end": "2026-12-11T11:00:00.000Z",
-    "commit": "b6fa650c2f1c1d0ace0d0ef4e424a57df8b6e354",
+    "commit": "0f8e0841a552480525bd5ebafe36ffbdebfe0622",
     "stats": {
       "newScreens": 0,
-      "changedScreens": 0,
+      "changedScreens": 5,
       "screens": 50,
-      "prs": 1,
-      "contributors": 1,
+      "prs": 16,
+      "contributors": 6,
       "failed": 0
     }
   },
