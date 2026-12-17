@@ -5,8 +5,6 @@
   </a>
 </p>
 
-# Weekly demo
-
 Every Friday at 07:30 (Swiss time), a GitHub Actions workflow builds a visual demo of what changed in
 [FestivAR](https://github.com/SwEnt-FestivAR/FestivAR) during the current sprint (Friday 12:00 →
 Friday 12:00; Sprint 6 = 13 → 20 Nov 2026) and publishes it to GitHub Pages: new screens, modified
