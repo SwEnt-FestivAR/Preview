@@ -1,3 +1,10 @@
+<!-- Co-authored-by: Claude Sonnet 5.5 <noreply@anthropic.com> -->
+<p align="center">
+  <a href="https://swent-festivar.github.io/Preview/" title="Open the Weekly Preview site">
+    <img src=".github/assets/banner.svg" alt="Weekly Preview: open the site" width="100%"/>
+  </a>
+</p>
+
 # Weekly demo
 
 Every Friday at 07:30 (Swiss time), a GitHub Actions workflow builds a visual demo of what changed in
