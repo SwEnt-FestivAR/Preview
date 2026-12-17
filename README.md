@@ -61,3 +61,11 @@ npm install
 bash scripts/capture.sh <festivar-clone> origin/main 2026-11-16 history
 node scripts/serve.mjs history   # http://localhost:8090
 ```
+
+---
+
+<p align="center">
+  <a href="https://github.com/SwEnt-FestivAR" title="All the repositories of FestivAR">
+    <img src=".github/assets/organization-banner.svg" alt="All the repositories of FestivAR: open the organization page" width="100%"/>
+  </a>
+</p>

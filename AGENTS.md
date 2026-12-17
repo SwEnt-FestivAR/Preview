@@ -52,6 +52,7 @@ Compose) and publishes it to GitHub Pages:
 ```
 .github/workflows/weekly.yml   Schedule (Friday 07:30 Swiss), capture, save history, deploy Pages
 .github/assets/banner.svg      The banner at the top of README.md
+.github/assets/organization-banner.svg  The banner linking to the organization page, at the end of README.md
 capture/WeeklyDemoCapture.kt   Robolectric test template copied into the FestivAR clone
 scripts/
   capture.sh                   One full capture of FestivAR at a ref, recorded in one sprint
